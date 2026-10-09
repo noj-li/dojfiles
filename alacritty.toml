@@ -1,0 +1,15 @@
+[general]
+
+live_config_reload = true
+
+[window]
+
+padding = { x = 5, y = 5 }
+decorations = "None"
+opacity = 0.9
+blur = true
+
+[font]
+
+normal = { family = "SauceCodePro Nerd Font", style = "Regular" }
+size = 13.0
