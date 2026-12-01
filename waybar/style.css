@@ -1,12 +1,12 @@
 * {
     /* `otf-font-awesome` is required to be installed for icons */
-    font-family: FontAwesome, Roboto, Helvetica, Arial, sans-serif;
+    font-family: FontAwesome, SauceCode Nerd Font;
     font-size: 13px;
 }
 
 window#waybar {
     background-color: rgba(43, 48, 59, 0.5);
-    border-bottom: 3px solid rgba(100, 114, 125, 0.5);
+    border-bottom: 0px solid rgba(43, 48, 59, 0.5);
     color: #ffffff;
     transition-property: background-color;
     transition-duration: .5s;
@@ -48,27 +48,30 @@ button:hover {
     box-shadow: inset 0 -3px #ffffff;
 }
 
-/* you can set a style on hover for any module like this */
+/* 
+you can set a style on hover for any module like this
+
 #pulseaudio:hover {
     background-color: #a37800;
 }
+*/
 
-#workspaces button {
+workspaces button {
     padding: 0 5px;
     background-color: transparent;
     color: #ffffff;
 }
 
-#workspaces button:hover {
+workspaces button:hover {
     background: rgba(0, 0, 0, 0.2);
 }
 
-#workspaces button.focused, #workspaces button.active {
+workspaces button.focused, #workspaces button.active {
     background-color: #64727D;
     box-shadow: inset 0 -3px #ffffff;
 }
 
-#workspaces button.urgent {
+workspaces button.urgent {
     background-color: #eb4d4b;
 }
 
@@ -77,10 +80,10 @@ button:hover {
     box-shadow: inset 0 -3px #ffffff;
 }
 
-#clock,
-#battery,
+clock,
+battery,
 #cpu,
-#memory,
+memory,
 #disk,
 #temperature,
 #backlight,
@@ -88,18 +91,18 @@ button:hover {
 #pulseaudio,
 #wireplumber,
 #custom-media,
-#tray,
+tray,
 #mode,
 #idle_inhibitor,
 #scratchpad,
 #power-profiles-daemon,
-#mpd {
+/*mpd {
     padding: 0 10px;
     color: #ffffff;
 }
-
-#window,
-#workspaces {
+*/
+window,
+*workspaces {
     margin: 0 4px;
 }
 
@@ -113,16 +116,16 @@ button:hover {
     margin-right: 0;
 }
 
-#clock {
+clock {
     background-color: #64727D;
 }
 
-#battery {
+battery {
     background-color: #ffffff;
     color: #000000;
 }
 
-#battery.charging, #battery.plugged {
+battery.charging, #battery.plugged {
     color: #ffffff;
     background-color: #26A65B;
 }
@@ -173,7 +176,7 @@ label:focus {
     color: #000000;
 }
 
-#memory {
+memory {
     background-color: #9b59b6;
 }
 
@@ -234,7 +237,7 @@ label:focus {
     background-color: #eb4d4b;
 }
 
-#tray {
+tray {
     background-color: #2980b9;
 }
 
