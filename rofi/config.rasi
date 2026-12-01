@@ -1,5 +1,6 @@
 configuration{
-    modi: ["drun", "window", "run"];
+    modes: ["drun", "window", "run"];
+    font: "SauceCodePro Nerd Font 13";
     icon-theme: "Papirus-Dark";
     show-icons: true;
     terminal: "alacritty";
@@ -7,9 +8,9 @@ configuration{
     location: 0;
     disable-history: false;
     sidebar-mode: false;
-    display-drun: " ";
-    display-run: " ";
-    display-window: " ";
+    display-drun: "|  ";
+    display-run: "|  ";
+    display-window: "|  ";
     
     //adding vim keybindings
     kb-row-up: "Up,Control+k";
@@ -26,4 +27,4 @@ configuration{
     kb-move-char-forward: "Control+f";
     kb-mode-complete: "Control+o";
 }
-@theme "tokyonight.rasi"
+@theme "rosepine.rasi"
